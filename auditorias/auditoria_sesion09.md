@@ -66,9 +66,24 @@ void reportar(const char *archivo, int linea, int columna, const char *mensaje, 
 
 ### Salida del harness
 ```text
-Al realizar esta actividad identifiqué que una de las dificultades era acomodar correctamente la información del error, ya que se necesitaba mostrar el nombre del archivo, la línea, la columna y el mensaje en un mismo texto.
+=== AUDITORIA SESION 09 - Diagnostico con linea y columna ===
+Caso                               esperado:              obtenido:              resultado
+[ 1] main.c:14:5
+     esperado: main.c:14:5: error: tipo incompatible
+     obtenido: main.c:14:5: error: tipo incompatible
+     -> OK
+[ 2] a.c:1:1
+     esperado: a.c:1:1: error: x
+     obtenido: a.c:1:1: error: x
+     -> OK
+[ 3] linea 0
+     esperado: x.c:0:0: error: y
+     obtenido: x.c:0:0: error: y
+     -> OK
+[ 4] cap=10 trunca                      esperado: main.c:14    obtenido: main.c:14    OK
 
-También debía tener cuidado con el espacio disponible en la variable de salida, porque si el mensaje era más largo que el espacio reservado podía ocasionar problemas de memoria. Por eso fue necesario utilizar una función que permitiera controlar la cantidad de caracteres que se escriben.
+RESULTADO: 4/4 pruebas superadas
+TODO EN VERDE. Documenta tu auditoria en auditorias/auditoria_sesion09.md
 ```
 
 * [x] Caso base y límites superados sin *Crash*.
