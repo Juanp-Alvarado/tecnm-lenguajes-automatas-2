@@ -112,11 +112,11 @@ Caso                               esperado:              obtenido:             
 [ 2] compatible(FLOAT,INT)              esperado: 1            obtenido: 1            OK
 [ 3] compatible(INT,FLOAT)              esperado: 0            obtenido: 0            OK
 [ 4] compatible(INT,ERROR)              esperado: 0            obtenido: 0            OK
-[ 5] nombre_tipo(INT)                   esperado: int          obtenido: INT          FALLA
-[ 6] nombre_tipo(ERROR)                 esperado: error        obtenido: ERROR        FALLA
+[ 5] nombre_tipo(INT)                   esperado: int          obtenido: int          OK
+[ 6] nombre_tipo(ERROR)                 esperado: error        obtenido: error        OK
 
-RESULTADO: 4/6 pruebas superadas
-Aun hay 2 caso(s) sin resolver. Revisa tu implementacion.
+RESULTADO: 6/6 pruebas superadas
+TODO EN VERDE. Documenta tu auditoria en auditorias/auditoria_sesion06.md
 ```
 
 * [x] Caso base y límites superados sin *Crash*.
